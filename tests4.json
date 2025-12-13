@@ -1,0 +1,5 @@
+[
+    { "opcode": "LOAD_CONST", "args": { "value": 13, "addr": 0 } },
+    { "opcode": "WRITE_MEM",  "args": { "addr_dst": 100, "addr_src": 0 } },
+    { "opcode": "BITREVERSE", "args": { "addr_dst": 101, "addr_src": 100 } }
+]

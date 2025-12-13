@@ -1,0 +1,21 @@
+[
+    { "opcode": "LOAD_CONST", "args": { "value": 1, "addr": 0 } },
+    { "opcode": "WRITE_MEM",  "args": { "addr_dst": 10, "addr_src": 0 } },
+    { "opcode": "BITREVERSE", "args": { "addr_dst": 10, "addr_src": 10 } },
+
+    { "opcode": "LOAD_CONST", "args": { "value": 16, "addr": 0 } },
+    { "opcode": "WRITE_MEM",  "args": { "addr_dst": 11, "addr_src": 0 } },
+    { "opcode": "BITREVERSE", "args": { "addr_dst": 11, "addr_src": 11 } },
+
+    { "opcode": "LOAD_CONST", "args": { "value": 32, "addr": 0 } },
+    { "opcode": "WRITE_MEM",  "args": { "addr_dst": 12, "addr_src": 0 } },
+    { "opcode": "BITREVERSE", "args": { "addr_dst": 12, "addr_src": 12 } },
+
+    { "opcode": "LOAD_CONST", "args": { "value": 64, "addr": 0 } },
+    { "opcode": "WRITE_MEM",  "args": { "addr_dst": 13, "addr_src": 0 } },
+    { "opcode": "BITREVERSE", "args": { "addr_dst": 13, "addr_src": 13 } },
+
+    { "opcode": "LOAD_CONST", "args": { "value": 128, "addr": 0 } },
+    { "opcode": "WRITE_MEM",  "args": { "addr_dst": 14, "addr_src": 0 } },
+    { "opcode": "BITREVERSE", "args": { "addr_dst": 14, "addr_src": 14 } }
+]

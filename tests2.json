@@ -1,0 +1,18 @@
+[
+    {
+        "opcode": "LOAD_CONST",
+        "args": { "value": 15, "addr": 3 }
+    },
+    {
+        "opcode": "READ_MEM",
+        "args": { "addr_src": 194, "addr_dst": 5 }
+    },
+    {
+        "opcode": "WRITE_MEM",
+        "args": { "addr_dst": 468, "addr_src": 6 }
+    },
+    {
+        "opcode": "BITREVERSE",
+        "args": { "addr_dst": 798, "addr_src": 289 }
+    }
+]
